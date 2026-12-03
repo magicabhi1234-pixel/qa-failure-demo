@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,98 +7,165 @@
     <meta name="robots" content="index, follow">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
+    <title>Nexora | Digital Solutions</title>
+    <meta name="description" content="We build digital experiences that move businesses forward.">
+
     <style>
         * {
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             margin: 0;
+            min-width: 0;
+            overflow-x: hidden;
             font-family: Arial, sans-serif;
             background: #0b1020;
             color: #ffffff;
             line-height: 1.6;
         }
 
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        a {
+            transition: 0.3s ease;
+        }
+
         header {
+            width: 100%;
+            min-height: 85px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 25px 7%;
+            padding: 20px 7%;
             background: #111a30;
+            gap: 25px;
         }
 
         .logo {
-            font-size: 25px;
+            font-size: 27px;
             font-weight: 800;
             color: #7c9cff;
+            white-space: nowrap;
         }
 
         nav {
             display: flex;
+            align-items: center;
             gap: 30px;
         }
 
         nav a {
             color: #ffffff;
             text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #7c9cff;
         }
 
         .hero {
-            padding: 100px 7%;
+            padding: 90px 7%;
             background: linear-gradient(120deg, #17294d, #111a30);
         }
 
-        .hero h2 {
-            font-size: 55px;
-            max-width: 800px;
-            line-height: 1.1;
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 58px);
+            max-width: 850px;
+            line-height: 1.15;
+            margin: 0 0 25px;
         }
 
         .hero p {
             max-width: 650px;
             color: #c3cce0;
             font-size: 18px;
+            margin: 0;
         }
 
         .btn {
             display: inline-block;
-            margin-top: 20px;
+            margin-top: 25px;
             padding: 14px 28px;
             background: #7c9cff;
             color: #080e1d;
             text-decoration: none;
             border-radius: 5px;
+            font-weight: 700;
+        }
+
+        .btn:hover {
+            background: #ffffff;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 1200px;
+            height: 420px;
+            object-fit: cover;
+            margin-top: 45px;
+            border-radius: 8px;
         }
 
         section {
-            padding: 75px 7%;
+            padding: 80px 7%;
         }
 
         .section-title {
-            font-size: 36px;
-            margin-bottom: 35px;
+            font-size: clamp(28px, 4vw, 38px);
+            margin: 0 0 35px;
         }
 
         .cards {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 25px;
         }
 
         .card {
+            min-width: 0;
             background: #151f35;
-            padding: 25px;
+            padding: 22px;
             border-radius: 10px;
+            overflow: hidden;
         }
 
         .card img {
             width: 100%;
-            height: 200px;
+            height: 210px;
             object-fit: cover;
+            border-radius: 5px;
         }
 
         .card h3 {
+            color: #8daaff;
+            font-size: 22px;
+            margin: 20px 0 10px;
+        }
+
+        .card h4 {
+            color: #8daaff;
+            font-size: 22px;
+            margin: 20px 0 10px;
+        }
+
+        .card p {
+            color: #c3cce0;
+        }
+
+        .card a {
             color: #8daaff;
         }
 
@@ -105,61 +173,162 @@
             background: #10182b;
         }
 
+        .service-item {
+            margin-bottom: 35px;
+        }
+
+        .service-item h3 {
+            color: #8daaff;
+        }
+
         .contact {
             background: #17294d;
         }
 
-        input, textarea {
+        .contact form {
+            width: 100%;
+            max-width: 700px;
+        }
+
+        input,
+        textarea {
+            display: block;
             width: 100%;
             padding: 15px;
-            margin: 10px 0;
+            margin: 12px 0;
             border: 1px solid #384764;
+            border-radius: 4px;
             background: #0b1020;
             color: white;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        textarea {
+            min-height: 140px;
+            resize: vertical;
         }
 
         button {
             padding: 15px 30px;
             background: #7c9cff;
+            color: #080e1d;
             border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: 700;
             cursor: pointer;
         }
 
+        button:hover {
+            background: #ffffff;
+        }
+
         footer {
-            padding: 35px 7%;
+            padding: 40px 7%;
             background: #080d19;
         }
 
-        footer a {
-            color: #8daaff;
-            margin-right: 20px;
+        footer h2 {
+            color: #7c9cff;
         }
 
-        @media(max-width: 768px) {
+        footer a {
+            display: inline-block;
+            color: #8daaff;
+            margin: 8px 20px 8px 0;
+        }
+
+        @media (max-width: 900px) {
+            header {
+                padding: 20px 5%;
+            }
+
+            nav {
+                gap: 15px;
+            }
+
+            .hero {
+                padding: 70px 5%;
+            }
+
+            section {
+                padding: 65px 5%;
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .hero-image {
+                height: 350px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                min-height: 70px;
+                padding: 18px 6%;
+            }
+
             nav {
                 display: none;
             }
 
-            .hero h2 {
-                font-size: 38px;
+            .logo {
+                font-size: 23px;
+            }
+
+            .hero {
+                padding: 55px 6%;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .hero-image {
+                height: 230px;
+                margin-top: 30px;
+            }
+
+            section {
+                padding: 50px 6%;
             }
 
             .cards {
                 grid-template-columns: 1fr;
+                gap: 20px;
             }
 
-            body {
-                min-width: 360px;
+            .card img {
+                height: 210px;
             }
 
-            section {
-                padding: 45px 6%;
+            .section-title {
+                margin-bottom: 25px;
+            }
+
+            footer {
+                padding: 35px 6%;
             }
         }
 
-        @media(max-width: 400px) {
-            .hero h2 {
-                font-size: 34px;
+        @media (max-width: 380px) {
+            .hero h1 {
+                font-size: 31px;
+            }
+
+            .hero-image {
+                height: 190px;
+            }
+
+            .card {
+                padding: 17px;
             }
         }
     </style>
@@ -181,20 +350,29 @@
 <main>
 
     <section class="hero">
-        <h2>We Build Digital Experiences That Move Businesses Forward</h2>
 
-        <p>
-            We help businesses transform ideas into digital products through
-            technology, strategy and creative thinking.
-        </p>
+        <div class="hero-content">
+            <h1>We Build Digital Experiences That Move Businesses Forward</h1>
 
-        <a href="/get-started-missing" class="btn">Get Started</a>
+            <p>
+                We help businesses transform ideas into digital products through
+                technology, strategy and creative thinking.
+            </p>
 
-        <img src="https://magicabhi1234-pixel.github.io/qa-failure-demo/images/missing-hero.jpg"
-             width="1200" height="600">
+            <a href="/get-started-missing" class="btn">Get Started</a>
+        </div>
+
+        <img
+            class="hero-image"
+            src="https://magicabhi1234-pixel.github.io/qa-failure-demo/images/missing-hero.jpg"
+            width="1200"
+            height="600"
+        >
+
     </section>
 
     <section>
+
         <h2 class="section-title">Our Expertise</h2>
 
         <div class="cards">
@@ -221,30 +399,45 @@
             </div>
 
         </div>
+
     </section>
 
     <section class="services">
+
         <h2 class="section-title">Why Choose Nexora?</h2>
 
-        <h4>Innovative Solutions</h4>
-        <p>We create solutions that help brands grow.</p>
+        <div class="service-item">
+            <h4>Innovative Solutions</h4>
+            <p>We create solutions that help brands grow.</p>
+        </div>
 
         <h2>Our Process</h2>
 
-        <h5>Research and Planning</h5>
-        <p>Understanding your business and its requirements.</p>
+        <div class="service-item">
+            <h5>Research and Planning</h5>
+            <p>Understanding your business and its requirements.</p>
+        </div>
 
-        <h3>Design and Development</h3>
-        <p>Creating modern and scalable digital solutions.</p>
+        <div class="service-item">
+            <h3>Design and Development</h3>
+            <p>Creating modern and scalable digital solutions.</p>
+        </div>
 
-        <h2>Launch and Support</h2>
-        <p>Delivering projects and supporting future growth.</p>
+        <div class="service-item">
+            <h2>Launch and Support</h2>
+            <p>Delivering projects and supporting future growth.</p>
+        </div>
+
+        <p>We provide innovativ digital solutons for growing busineses.</p>
+
     </section>
 
     <section>
+
         <h2 class="section-title">Our Work</h2>
 
         <div class="cards">
+
             <div class="card">
                 <img src="https://example.invalid/project-one.jpg">
                 <h3>Project One</h3>
@@ -259,30 +452,45 @@
                 <img src="https://example.invalid/project-three.jpg">
                 <h3>Project Three</h3>
             </div>
+
         </div>
+
     </section>
 
     <section class="contact">
+
         <h2 class="section-title">Let's Work Together</h2>
 
         <form action="/submit-missing" method="POST">
+
             <input type="text" placeholder="Your Name">
+
             <input type="email" placeholder="Your Email">
+
             <input type="tel" placeholder="Phone Number">
+
             <textarea placeholder="Your Message"></textarea>
+
             <button type="submit">Send Message</button>
+
         </form>
+
     </section>
 
 </main>
 
 <footer>
+
     <h2>NEXORA.</h2>
+
     <p>Building better digital experiences.</p>
 
     <a href="/privacy-policy-missing">Privacy Policy</a>
+
     <a href="/terms-missing">Terms & Conditions</a>
+
     <a href="https://example.invalid/">External Website</a>
+
 </footer>
 
 <script>
