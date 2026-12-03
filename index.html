@@ -115,6 +115,17 @@ nav{gap:12px}
 .hero-image{height:200px}
 }
 </style>
+
+<script>
+(function(){
+let total=0;
+for(let i=0;i<5000000;i++){
+total+=Math.sqrt(i);
+}
+window.demoPerformanceTest=total;
+})();
+</script>
+
 </head>
 
 <body>
@@ -144,9 +155,8 @@ nav{gap:12px}
 </div>
 
 <img class="hero-image"
-src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600"
-alt="Modern creative office workspace"
-width="1600" height="600">
+src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=3000&q=100"
+alt="Modern creative office workspace">
 </div>
 </section>
 
@@ -154,14 +164,14 @@ width="1600" height="600">
 <div class="container">
 <div class="section-heading">
 <span class="eyebrow">What We Do</span>
-<h1 class="section-title">Our Expertise</h1>
+<h2 class="section-title">Our Expertise</h2>
 <p class="section-description">We combine creativity, technology and strategy to deliver meaningful digital solutions for modern businesses.</p>
 </div>
 
 <div class="cards">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Developer working on a laptop" width="800" height="500">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=2000&q=100" alt="Developer working on a laptop" loading="lazy">
 <div class="card-content">
 <h3>Web Development</h3>
 <p>Custom digital experiences built for modern businesses.</p>
@@ -170,7 +180,7 @@ width="1600" height="600">
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" width="800" height="500">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=2000&q=100" loading="lazy">
 <div class="card-content">
 <h3>Digital Marketing</h3>
 <p>Grow your brand with data-driven marketing strategies.</p>
@@ -179,7 +189,7 @@ width="1600" height="600">
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800" alt="Business consulting and strategy meeting" width="800" height="500">
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=2000&q=100" alt="Business consulting and strategy meeting" loading="lazy">
 <div class="card-content">
 <h3>Business Consulting</h3>
 <p>Build a stronger foundation for your business.</p>
@@ -261,7 +271,7 @@ width="1600" height="600">
 <div class="cards">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Website analytics dashboard" width="800" height="500">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=2000&q=100" alt="Website analytics dashboard" loading="lazy">
 <div class="card-content">
 <h3>Digital Business Platform</h3>
 <p>A modern platform built for business growth.</p>
@@ -269,7 +279,7 @@ width="1600" height="600">
 </div>
 
 <div class="card">
-<img src="https://example.invalid/project-two.jpg" alt="Creative website project" width="800" height="500">
+<img src="https://example.invalid/project-two.jpg" alt="Creative website project" loading="lazy">
 <div class="card-content">
 <h3>Creative Brand Website</h3>
 <p>A visually engaging brand experience.</p>
@@ -277,7 +287,7 @@ width="1600" height="600">
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800" alt="Team collaborating on a project" width="800" height="500">
+<img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=2000&q=100" alt="Team collaborating on a project" loading="lazy">
 <div class="card-content">
 <h3>Business Management</h3>
 <p>Digital solutions for modern teams.</p>
