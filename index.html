@@ -4,9 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="index, follow">
-<title>Nexora | Creative Digital Agency</title>
-<meta name="description" content="Nexora helps businesses grow through innovative digital experiences, web development and creative strategies.">
+<meta name="robots" content="noindex, nofollow">
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -119,10 +117,26 @@ nav{gap:12px}
 <script>
 (function(){
 let total=0;
-for(let i=0;i<5000000;i++){
+for(let i=0;i<25000000;i++){
 total+=Math.sqrt(i);
 }
-window.demoPerformanceTest=total;
+window.performanceTestOne=total;
+})();
+
+(function(){
+let total=0;
+for(let i=0;i<25000000;i++){
+total+=Math.sqrt(i);
+}
+window.performanceTestTwo=total;
+})();
+
+(function(){
+let total=0;
+for(let i=0;i<25000000;i++){
+total+=Math.sqrt(i);
+}
+window.performanceTestThree=total;
 })();
 </script>
 </head>
@@ -154,8 +168,9 @@ window.demoPerformanceTest=total;
 </div>
 
 <img class="hero-image"
-src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=3000&q=100"
-alt="Modern creative office workspace">
+src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=4000&q=100"
+alt="Modern creative office workspace"
+width="4000" height="1200">
 </div>
 </section>
 
@@ -170,7 +185,7 @@ alt="Modern creative office workspace">
 <div class="cards">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=2000&q=100" alt="Developer working on a laptop" loading="lazy">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=2000&q=100" alt="Developer working on a laptop" width="2000" height="500" loading="lazy">
 <div class="card-content">
 <h3>Web Development</h3>
 <p>Custom digital experiences built for modern businesses.</p>
@@ -179,7 +194,7 @@ alt="Modern creative office workspace">
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=2000&q=100" loading="lazy">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=2000&q=100" width="2000" height="1600" loading="lazy">
 <div class="card-content">
 <h3>Digital Marketing</h3>
 <p>Grow your brand with data-driven marketing strategies.</p>
@@ -188,7 +203,7 @@ alt="Modern creative office workspace">
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=2000&q=100" alt="Business consulting and strategy meeting" loading="lazy">
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=2000&q=100" alt="Business consulting and strategy meeting" width="2000" height="700" loading="lazy">
 <div class="card-content">
 <h3>Business Consulting</h3>
 <p>Build a stronger foundation for your business.</p>
@@ -270,7 +285,7 @@ alt="Modern creative office workspace">
 <div class="cards">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=2000&q=100" alt="Website analytics dashboard" loading="lazy">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=2000&q=100" alt="Website analytics dashboard" width="2000" height="1000" loading="lazy">
 <div class="card-content">
 <h3>Digital Business Platform</h3>
 <p>A modern platform built for business growth.</p>
@@ -278,7 +293,7 @@ alt="Modern creative office workspace">
 </div>
 
 <div class="card">
-<img src="https://example.invalid/project-two.jpg" alt="Creative website project" loading="lazy">
+<img src="https://example.invalid/project-two.jpg" alt="Creative website project" width="400" height="1600" loading="lazy">
 <div class="card-content">
 <h3>Creative Brand Website</h3>
 <p>A visually engaging brand experience.</p>
@@ -286,7 +301,7 @@ alt="Modern creative office workspace">
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=2000&q=100" alt="Team collaborating on a project" loading="lazy">
+<img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=2000&q=100" alt="Team collaborating on a project" width="2000" height="500" loading="lazy">
 <div class="card-content">
 <h3>Business Management</h3>
 <p>Digital solutions for modern teams.</p>
